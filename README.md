@@ -9,12 +9,12 @@
 
 <br>
 
+<br>
+
+<br>
+
 <img alt="Fourth Quadrant" src="assets/fourth-quadrant-light.svg#gh-light-mode-only" height="40">
 <img alt="Fourth Quadrant" src="assets/fourth-quadrant-dark.svg#gh-dark-mode-only" height="40">
-
-<br>
-
-<br>
 
 <br>
 

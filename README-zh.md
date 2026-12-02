@@ -1,5 +1,8 @@
 <div align="center">
 
+<img alt="Fourth Quadrant" src="assets/fourth-quadrant-light.svg#gh-light-mode-only" height="40">
+<img alt="Fourth Quadrant" src="assets/fourth-quadrant-dark.svg#gh-dark-mode-only" height="40">
+
 <img alt="helloOnce：小 h 落下来，挥手打招呼，把自己的名字甩了出来。" src="assets/opening-light.webp#gh-light-mode-only" width="100%">
 <img alt="helloOnce：小 h 落下来，挥手打招呼，把自己的名字甩了出来。" src="assets/opening-dark.webp#gh-dark-mode-only" width="100%">
 
@@ -9,7 +12,7 @@ HelloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 [**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--0121-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
 
-> **最新版：HelloOnce 0.1.21**，macOS（Apple 芯片）和 Windows（x64）。Linux（x86_64）目前是 0.1.9，出新包前保持不变。已经装好的，打开**设置 → 通用 → 软件更新**。
+**最新版：HelloOnce 0.1.21**，macOS（Apple 芯片）和 Windows（x64）。Linux（x86_64）目前是 0.1.9，出新包前保持不变。已经装好的，打开**设置 → 通用 → 软件更新**。
 
 <br>
 

@@ -1,5 +1,8 @@
 <div align="center">
 
+<img alt="Fourth Quadrant" src="assets/fourth-quadrant-light.svg#gh-light-mode-only" height="40">
+<img alt="Fourth Quadrant" src="assets/fourth-quadrant-dark.svg#gh-dark-mode-only" height="40">
+
 <img alt="helloOnce: the little h drops in, waves hello and throws out its name." src="assets/opening-light.webp#gh-light-mode-only" width="100%">
 <img alt="helloOnce: the little h drops in, waves hello and throws out its name." src="assets/opening-dark.webp#gh-dark-mode-only" width="100%">
 
@@ -9,7 +12,7 @@ HelloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 [**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-0121) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
 
-> **Latest: HelloOnce 0.1.21** for macOS (Apple Silicon) and Windows (x64). Linux (x86_64) is on 0.1.9 until its next package. Already installed? Open **Settings → General → Software updates**.
+**Latest: HelloOnce 0.1.21** for macOS (Apple Silicon) and Windows (x64). Linux (x86_64) is on 0.1.9 until its next package. Already installed? Open **Settings → General → Software updates**.
 
 <br>
 

@@ -1,10 +1,22 @@
 <div align="center">
 
+<img alt="helloOnce: the little h drops in, waves hello and throws out its name." src="assets/opening-light.webp#gh-light-mode-only" width="100%">
+<img alt="helloOnce: the little h drops in, waves hello and throws out its name." src="assets/opening-dark.webp#gh-dark-mode-only" width="100%">
+
+<br>
+
+<br>
+
+<br>
+
 <img alt="Fourth Quadrant" src="assets/fourth-quadrant-light.svg#gh-light-mode-only" height="40">
 <img alt="Fourth Quadrant" src="assets/fourth-quadrant-dark.svg#gh-dark-mode-only" height="40">
 
-<img alt="helloOnce: the little h drops in, waves hello and throws out its name." src="assets/opening-light.webp#gh-light-mode-only" width="100%">
-<img alt="helloOnce: the little h drops in, waves hello and throws out its name." src="assets/opening-dark.webp#gh-dark-mode-only" width="100%">
+<br>
+
+<br>
+
+<br>
 
 ### Say hello once. Every agent knows you.
 

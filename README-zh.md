@@ -1,10 +1,22 @@
 <div align="center">
 
+<img alt="helloOnce：小 h 落下来，挥手打招呼，把自己的名字甩了出来。" src="assets/opening-light.webp#gh-light-mode-only" width="100%">
+<img alt="helloOnce：小 h 落下来，挥手打招呼，把自己的名字甩了出来。" src="assets/opening-dark.webp#gh-dark-mode-only" width="100%">
+
+<br>
+
+<br>
+
+<br>
+
 <img alt="Fourth Quadrant" src="assets/fourth-quadrant-light.svg#gh-light-mode-only" height="40">
 <img alt="Fourth Quadrant" src="assets/fourth-quadrant-dark.svg#gh-dark-mode-only" height="40">
 
-<img alt="helloOnce：小 h 落下来，挥手打招呼，把自己的名字甩了出来。" src="assets/opening-light.webp#gh-light-mode-only" width="100%">
-<img alt="helloOnce：小 h 落下来，挥手打招呼，把自己的名字甩了出来。" src="assets/opening-dark.webp#gh-dark-mode-only" width="100%">
+<br>
+
+<br>
+
+<br>
 
 ### 打一次招呼，每个 Agent 都认识你。
 

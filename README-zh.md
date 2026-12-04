@@ -24,7 +24,7 @@ HelloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 [**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--0121-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
 
-**最新版：HelloOnce 0.1.22**，macOS（Apple 芯片）和 Windows（x64）。Linux（x86_64）目前是 0.1.9，出新包前保持不变。已经装好的，打开**设置 → 通用 → 软件更新**。
+**最新版：HelloOnce 0.1.23**，macOS（Apple 芯片）和 Windows（x64）。Linux（x86_64）目前是 0.1.9，出新包前保持不变。已经装好的，打开**设置 → 通用 → 软件更新**。
 
 <br>
 
@@ -39,8 +39,8 @@ HelloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 <div align="center">
 
-<img alt="版本 0.1.22，存储在你的电脑上，本机 WebUI 界面，MCP 提供 14 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="版本 0.1.22，存储在你的电脑上，本机 WebUI 界面，MCP 提供 14 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="版本 0.1.23，存储在你的电脑上，本机 WebUI 界面，MCP 提供 14 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="版本 0.1.23，存储在你的电脑上，本机 WebUI 界面，MCP 提供 14 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -114,8 +114,8 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 <div align="center">
 
-<img alt="各平台安装包：macOS Apple 芯片 0.1.22、Linux x86_64 0.1.9、Windows x64 0.1.22，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="各平台安装包：macOS Apple 芯片 0.1.22、Linux x86_64 0.1.9、Windows x64 0.1.22，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.1.23、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.1.23、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -123,8 +123,8 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 | 平台 | 系统要求 | 最新安装包 |
 |---|---|---|
-| macOS（Apple 芯片） | macOS 14 或更高 | [0.1.22][release] |
-| Windows（x64） | Windows 10/11 | [0.1.22][release] |
+| macOS（Apple 芯片） | macOS 14 或更高 | [0.1.23][release] |
+| Windows（x64） | Windows 10/11 | [0.1.23][release] |
 | Linux（x86_64） | glibc 2.35 或更高（如 Ubuntu 22.04+） | [0.1.9][release-019] |
 
 没有 Intel Mac 安装包。运行安装器需要 Python 3.9+（Windows 上用 `py -3 install.py …`）；程序本身自带运行环境。
@@ -143,21 +143,21 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
    Windows PowerShell Get-FileHash .\install.py -Algorithm SHA256
    ```
 
-3. 用该发布页的版本号运行安装器（macOS 和 Windows 用 `v0.1.22`，Linux 用 `v0.1.9`）：
+3. 用该发布页的版本号运行安装器（macOS 和 Windows 用 `v0.1.23`，Linux 用 `v0.1.9`）：
 
    ```bash
-   python3 install.py --version v0.1.22 --repo FourthQuadrantInc/HelloOnce-Public-Beta --clients claude --start --autostart
+   python3 install.py --version v0.1.23 --repo FourthQuadrantInc/HelloOnce-Public-Beta --clients claude --start
    ```
 
-安装器会选出适合这台电脑的安装包并对照 `SHA256SUMS` 校验，装到 `~/.local/bin`（Windows 用带版本号的 `.exe`，运行中的客户端不会挡住升级），备份并合并你所用 Agent 的配置，然后启动本机 WebUI。`--start` 立即启动；`--autostart` 每次登录时自动启动。
+安装器会选出适合这台电脑的安装包并对照 `SHA256SUMS` 校验，装到 `~/.local/bin`（Windows 用带版本号的 `.exe`，运行中的客户端不会挡住升级），备份并合并你所用 Agent 的配置，然后启动本机 WebUI。`--start` 立即启动；以后每次登录也会自动启动（`--no-autostart` 可跳过，设置里也有开关）。
 
-也可以自己解压安装包，运行 `./helloonce setup --clients claude --start --autostart`（Windows 上是 `helloonce.exe`）。
+也可以自己解压安装包，运行 `./helloonce setup --clients claude --start`（Windows 上是 `helloonce.exe`）。
 
 安装包文件名（用于脚本下载）：
 
 ```text
-helloonce-v0.1.22-macos-arm64.tar.gz
-helloonce-v0.1.22-windows-x86_64.zip
+helloonce-v0.1.23-macos-arm64.tar.gz
+helloonce-v0.1.23-windows-x86_64.zip
 openworld-memory-v0.1.9-linux-x86_64.tar.gz
 ```
 
@@ -180,19 +180,14 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · 0.1.22 新内容
+## 03 · 0.1.23 新内容
 
-2026 年 12 月 4 日发布 macOS（Apple 芯片）版和 Windows（x64）版。
+2026 年 12 月 5 日发布 macOS（Apple 芯片）版和 Windows（x64）版，同时发布 HelloOnce 安卓版 2.1。
 
-> **正在用 0.1.20 或 0.1.21？请手动安装一次 0.1.22**（数据、设置和连接都不变），之后就能在应用里更新了。
+- **手机记录。** 安卓 App 用无障碍服务记下手机上看到的和做的——只在你打开之后；iPhone 的前台应用和 Safari 网页经这台 Mac 读入。两边和电脑记录进同一条十分钟时间流，规整规则相同。
+- **登录时自己启动。** 安装时就在 macOS、Windows、Linux 上设好，设置里有开关。Windows 上不再弹黑窗，手动装新版后也不会还指着上一版。
 
-- **更新由新程序自己完成。** 安装交给新程序，更新环节出问题，下一个版本就能修好。备份改用克隆或硬链接，更新后自检，七天后删除。
-- **身边设备的状态板。** 设备把自己在做的事报进来，Agent 用 `status:now` 读取；随包带 webhook、Home Assistant、MQTT 和拓竹打印机插件。
-- **同一段时间，所有来源。** 同一时刻的录音、照片、电脑记录、通话和聊天并排给出；你眼下正在做的事会附在每个答案旁边。
-- **照片和录音只留一份。** 手机重新压缩过的同一张照片会被认出来，不再读第二遍。
-- **粘贴上传。** 在上传框里按 ⌘V / Ctrl+V，截图或复制的文件直接进列表。
-
-完整说明：[0.1.22](docs/releases/0.1.22.zh-CN.md)。更早的版本：[0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
+完整说明：[0.1.23](docs/releases/0.1.23.zh-CN.md)。更早的版本：[0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
 
 <div align="center">
 
@@ -246,7 +241,7 @@ MCP 服务会向每个 Agent 说明以下规则：
 
 打开**连接 → 来源 → 添加手机**，两个 App 并排显示，各有二维码和链接：
 
-- **安卓：** [HelloOnce 安卓版 2.0][android]（Android 10 或更高，不需要 root）。
+- **安卓：** [HelloOnce 安卓版 2.1][android]（Android 10 或更高，不需要 root）。
 - **iPhone：** 通过 TestFlight 测试（[加入][ios]；先装 Apple 的 TestFlight App）。
 
 在 App 里扫码配对，再打开你想同步的类别：通讯录、日历、短信、通话、照片和视频、录音、一个文件夹、通知、到访地点、应用使用时间和健康数据。每一类存成各自的记录，HelloOnce 里手机的页面会显示收到了哪些。录音用你的语音模型转写（登录 HelloOnce 账号即自动配好）。
@@ -422,12 +417,12 @@ POST /api/sources/{source_id}/events     -> 每个来源的令牌
 
 <br>
 
-[release]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.22
+[release]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.23
 [release-019]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.9
 [releases]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases
-[android]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/helloonce-android-v2.0.0.apk
+[android]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/helloonce-android-v2.1.0.apk
 [ios]: https://testflight.apple.com/join/E5Ua7t5M
-[mobile]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/MOBILE-VOICE.md
-[connectors]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/CONNECTORS.md
-[source-api]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/SOURCE-API.md
-[updates]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/UPDATES.md
+[mobile]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/MOBILE-VOICE.md
+[connectors]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/CONNECTORS.md
+[source-api]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/SOURCE-API.md
+[updates]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/UPDATES.md

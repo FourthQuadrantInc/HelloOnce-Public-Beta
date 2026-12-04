@@ -24,7 +24,7 @@ HelloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 [**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-0121) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
 
-**Latest: HelloOnce 0.1.22** for macOS (Apple Silicon) and Windows (x64). Linux (x86_64) is on 0.1.9 until its next package. Already installed? Open **Settings → General → Software updates**.
+**Latest: HelloOnce 0.1.23** for macOS (Apple Silicon) and Windows (x64). Linux (x86_64) is on 0.1.9 until its next package. Already installed? Open **Settings → General → Software updates**.
 
 <br>
 
@@ -39,8 +39,8 @@ HelloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 <div align="center">
 
-<img alt="Version 0.1.22, storage on your computer, a local WebUI, and MCP with 14 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Version 0.1.22, storage on your computer, a local WebUI, and MCP with 14 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Version 0.1.23, storage on your computer, a local WebUI, and MCP with 14 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Version 0.1.23, storage on your computer, a local WebUI, and MCP with 14 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -114,8 +114,8 @@ To have your data organized, sign in to a HelloOnce account or add your own mode
 
 <div align="center">
 
-<img alt="Native packages: macOS Apple Silicon 0.1.22, Linux x86_64 0.1.9 and Windows x64 0.1.22, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Native packages: macOS Apple Silicon 0.1.22, Linux x86_64 0.1.9 and Windows x64 0.1.22, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Native packages: macOS Apple Silicon 0.1.23, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Native packages: macOS Apple Silicon 0.1.23, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -123,8 +123,8 @@ To have your data organized, sign in to a HelloOnce account or add your own mode
 
 | Platform | Requires | Latest package |
 |---|---|---|
-| macOS (Apple Silicon) | macOS 14 or later | [0.1.22][release] |
-| Windows (x64) | Windows 10/11 | [0.1.22][release] |
+| macOS (Apple Silicon) | macOS 14 or later | [0.1.23][release] |
+| Windows (x64) | Windows 10/11 | [0.1.23][release] |
 | Linux (x86_64) | glibc 2.35 or later (Ubuntu 22.04+) | [0.1.9][release-019] |
 
 There is no Intel Mac package. The installer needs Python 3.9+ (on Windows run it as `py -3 install.py …`); the app itself carries its own runtime.
@@ -143,21 +143,21 @@ There is no Intel Mac package. The installer needs Python 3.9+ (on Windows run i
    Windows PowerShell Get-FileHash .\install.py -Algorithm SHA256
    ```
 
-3. Run the installer with that release's version (`v0.1.22` on macOS and Windows, `v0.1.9` on Linux):
+3. Run the installer with that release's version (`v0.1.23` on macOS and Windows, `v0.1.9` on Linux):
 
    ```bash
-   python3 install.py --version v0.1.22 --repo FourthQuadrantInc/HelloOnce-Public-Beta --clients claude --start --autostart
+   python3 install.py --version v0.1.23 --repo FourthQuadrantInc/HelloOnce-Public-Beta --clients claude --start
    ```
 
-The installer picks the native archive for your computer and verifies it against `SHA256SUMS`, installs under `~/.local/bin` (a versioned `.exe` on Windows, so a running client does not block upgrades), backs up and merges your agent's settings, and starts the local WebUI. `--start` starts it now; `--autostart` starts it at every login.
+The installer picks the native archive for your computer and verifies it against `SHA256SUMS`, installs under `~/.local/bin` (a versioned `.exe` on Windows, so a running client does not block upgrades), backs up and merges your agent's settings, and starts the local WebUI. `--start` starts it now, and it starts again at every login (`--no-autostart` skips that; Settings has the switch).
 
-You can also extract a native archive yourself and run `./helloonce setup --clients claude --start --autostart` (`helloonce.exe` on Windows).
+You can also extract a native archive yourself and run `./helloonce setup --clients claude --start` (`helloonce.exe` on Windows).
 
 Package file names, for scripting a download:
 
 ```text
-helloonce-v0.1.22-macos-arm64.tar.gz
-helloonce-v0.1.22-windows-x86_64.zip
+helloonce-v0.1.23-macos-arm64.tar.gz
+helloonce-v0.1.23-windows-x86_64.zip
 openworld-memory-v0.1.9-linux-x86_64.tar.gz
 ```
 
@@ -180,19 +180,14 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · What's new in 0.1.22
+## 03 · What's new in 0.1.23
 
-Released 4 December 2026 for macOS (Apple Silicon) and Windows (x64).
+Released 5 December 2026 for macOS (Apple Silicon) and Windows (x64), with HelloOnce for Android 2.1.
 
-> **On 0.1.20 or 0.1.21? Install 0.1.22 by hand once** (data, settings and connections stay as they are). From then on, updates work from inside the app.
+- **Phone history.** The Android app records what you see and do on the phone with an accessibility service — only after you turn it on — and the iPhone's apps and Safari pages come in through this Mac. Both join computer history in the same ten-minute record, read with the same rules.
+- **HelloOnce starts when you log in.** Installing sets it up on macOS, Windows and Linux; Settings has the switch. On Windows it starts without a console window, and a manual install no longer leaves it pointing at the previous version.
 
-- **Updates install themselves.** The new program does the installing, so a problem in updating is fixed by the next release. Backups are clones or hard links, checked after the update and removed seven days later.
-- **A status board for the devices around you.** Devices report what they are doing and agents read it as `status:now`; plugins for webhook, Home Assistant, MQTT and Bambu Lab printers come with it.
-- **One stretch of time, every source.** Recordings, photos, this computer, calls and chats side by side for the same moment; what you are in the middle of rides beside every answer.
-- **Pictures and recordings kept once.** A phone's re-encoded copy of a photo you already have is recognized and not read twice.
-- **Paste to upload.** ⌘V / Ctrl+V puts a screenshot or a copied file in the upload panel.
-
-Full notes: [0.1.22](docs/releases/0.1.22.md). Earlier: [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
+Full notes: [0.1.23](docs/releases/0.1.23.md). Earlier: [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
 
 <div align="center">
 
@@ -246,7 +241,7 @@ Whether a tool is called is up to the agent's model, so these are instructions, 
 
 Open **Connections → Sources → Add a phone**. It shows both apps, each with a QR code and a link:
 
-- **Android:** [HelloOnce for Android 2.0][android] (Android 10 or later, no root).
+- **Android:** [HelloOnce for Android 2.1][android] (Android 10 or later, no root).
 - **iPhone:** a beta through TestFlight ([join][ios]; install Apple's TestFlight app first).
 
 Pair by scanning the code in the app, then turn on what you want sent: contacts, calendar, messages, calls, photos and videos, recordings, a folder, notifications, places, app usage and health data. Each kind arrives as its own records, and your phone's page shows what has arrived. Recordings are transcribed with your speech model (a HelloOnce account sets one up).
@@ -422,12 +417,12 @@ This is the public distribution repository for HelloOnce. It holds documentation
 
 <br>
 
-[release]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.22
+[release]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.23
 [release-019]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.9
 [releases]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases
-[android]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/helloonce-android-v2.0.0.apk
+[android]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/helloonce-android-v2.1.0.apk
 [ios]: https://testflight.apple.com/join/E5Ua7t5M
-[mobile]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/MOBILE-VOICE.md
-[connectors]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/CONNECTORS.md
-[source-api]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/SOURCE-API.md
-[updates]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.22/UPDATES.md
+[mobile]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/MOBILE-VOICE.md
+[connectors]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/CONNECTORS.md
+[source-api]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/SOURCE-API.md
+[updates]: https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/download/v0.1.23/UPDATES.md

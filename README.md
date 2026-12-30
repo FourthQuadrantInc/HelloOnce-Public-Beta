@@ -189,7 +189,6 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 - **Quicker searches.** With a lot of data, looking through it on your Mac went from several seconds, up to ten, to about two.
 - **It knows your voice.** helloOnce learns which words in a recording are yours. The voiceprint is made, encrypted and kept on your Mac, and you can turn it off.
 - **Home, Sources and Settings, tidied up.** One set of type sizes, glass icons you can change with a click, and the last things handed to your agents listed on Home.
-- **A change in what cloud models are sent.** Text sent to be organized and searched now carries other people's names as they are, so everything about one person lines up. Passwords and card numbers are still masked.
 
 Full notes: [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
 

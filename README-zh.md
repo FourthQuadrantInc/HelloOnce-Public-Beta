@@ -189,7 +189,6 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 - **搜得更快。** 资料多的时候，在本机翻找从几秒到十秒降到两秒左右。
 - **认得出你的声音。** 录音里哪些话是你说的，helloOnce 会自己学。声纹在你的 Mac 上生成、加密、保存，可以关掉。
 - **首页、来源和设置重新收拾过。** 字号统一，图标换成玻璃质感、点一下就能换，首页直接列出最近交给 Agent 的几次内容。
-- **发给云端模型的内容有变化。** 整理和搜索时发出去的文字，现在带着别人的真名，同一个人的事才能对上。密码和卡号照旧遮住。
 
 完整说明：[0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
 

@@ -186,7 +186,7 @@ data_get(user_id="me", key="status:now:home")
 
 ## 插件
 
-插件是一个文件夹，里面有一份说明和一个程序。helloOnce 负责启动程序、给它令牌，停了就再启动。0.2.0 的插件只能发读数，不能发事件。
+插件是一个文件夹，里面有一份说明和一个程序。helloOnce 负责启动程序、给它令牌，停了就再启动。目前插件只能发读数，不能发事件。
 
 自带四个：`home-assistant`、`mqtt`、`bambu-lab`、`webhook`。看看它们各需要什么：
 

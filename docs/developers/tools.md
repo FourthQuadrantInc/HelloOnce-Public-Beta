@@ -2,7 +2,7 @@
 
 [简体中文](tools.zh-CN.md) · [Get started](README.md) · [Bring your own data](sources.md)
 
-helloOnce 0.2.0 offers 15 tools on one MCP server, `my-data-wallet`. Call `tools/list` for the exact schemas. This page says what each tool is for and what to look at in the reply.
+helloOnce 0.3.0 offers 15 tools on one MCP server, `my-data-wallet`. Call `tools/list` for the exact schemas. This page says what each tool is for and what to look at in the reply.
 
 ## What applies to every tool
 
@@ -43,7 +43,7 @@ Answers a table of questions with facts and their sources.
 | `question` | Instead of `questions`: one question as a string. Refused while access is `ask`. |
 | `budget_tokens` | Size limit for the reply. Default 8,000 per row, at most 32,000 in total. |
 | `force` | `true` sends again what this session already received. |
-| `top_k` | How many results per row. Default 15. |
+| `top_k` | How many results per row. Default 40; `budget_tokens` usually ends it sooner. |
 | `exclude_source_agents` | `["self"]` leaves out what your own agent wrote. `["codex"]` leaves out one kind of agent. |
 
 A row can also have:
@@ -64,13 +64,15 @@ Read these in the reply:
 | `questions[].results[]` | The facts. `text` is the content. |
 | `questions[].inferred[]` | Guesses, when there are any. Present them as guesses. |
 | `results[].metadata.key` | Pass it to `data_get`. |
-| `.category`, `.when` | What kind of data it is, and its day in the owner's time zone. The time of day is only in `text`. |
-| `.source`, `.source_name` | Where it came from, in words. Not with `selected` access. |
+| `.when` | Its day in the owner's time zone. The time of day is only in `text`. |
+| `.source` | Where it came from, in words. With `selected` access you get `.category` instead: what kind of data it is. |
 | `.status` | `candidate_unreviewed`: nobody has confirmed it. Not with `selected` access. |
-| `.provenance` | How helloOnce knows: `observed`, `reported`, `inferred` and so on. |
-| `.fingerprint` | Changes when the content changes. |
+| `.source_nature` | How helloOnce knows, when that isn't the usual way: the user's own words, derived from records, and so on. |
+| `.quotes` | The original words it rests on, when they aren't in `text` already. |
 
-The same text can appear twice, once as a passage (`chk:…`) and once as a record (`rec:…`). Compare `fingerprint` to drop the copy, as `ask.py` does.
+Since 0.3.0 a search reply leaves out what only helloOnce itself uses, such as `framework_id`, `fingerprint`, `provenance` and `source_name`, so more of it is content. `data_get` with the `key` gives all of one item.
+
+The same text can appear twice, once as a passage (`chk:…`) and once as a record (`rec:…`). Compare the text to drop the copy, as `ask.py` does.
 
 **Refused when** `questions` and `question` are both missing, or a row lacks one of its four fields. While access is `ask`, also when you send more than one row or use an optional field.
 
@@ -145,7 +147,7 @@ Call it once with no arguments and store `cursor`. Next time, pass it as `since`
 - There is no content here. Fetch the keys you need with `data_get`.
 - `more: true`: call again now with the new cursor.
 - `reset: true`: your cursor no longer works, for example because your access changed. Drop what you kept and start again. No error is raised.
-- In 0.2.0, something an agent just added with `data_add` does not show up here. Its removal does.
+- For now, something an agent just added with `data_add` does not show up here. Its removal does.
 
 ### `data_sources`
 

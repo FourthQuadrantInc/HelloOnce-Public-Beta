@@ -2,7 +2,7 @@
 
 [English](tools.md) · [快速上手](README.zh-CN.md) · [接入你自己的数据](sources.zh-CN.md)
 
-helloOnce 0.2.0 有一个 MCP 服务 `my-data-wallet`，提供 15 个工具。准确的参数结构以 `tools/list` 为准，这里讲每个工具是干什么的、返回里该看什么。
+helloOnce 0.3.0 有一个 MCP 服务 `my-data-wallet`，提供 15 个工具。准确的参数结构以 `tools/list` 为准，这里讲每个工具是干什么的、返回里该看什么。
 
 ## 所有工具通用
 
@@ -43,7 +43,7 @@ Information access is limited. The wallet owner can review it in the ledger.
 | `question` | 代替 `questions`：一句话提问。`access` 是 `ask` 时会被拒绝。 |
 | `budget_tokens` | 回复的长度上限。默认每行 8,000，总共最多 32,000。 |
 | `force` | `true` 表示这次会话给过的也再给一遍。 |
-| `top_k` | 每行最多几条结果，默认 15。 |
+| `top_k` | 每行最多几条结果，默认 40；通常 `budget_tokens` 先到。 |
 | `exclude_source_agents` | `["self"]` 排除你自己的 agent 写的内容，`["codex"]` 排除某一类 agent。 |
 
 每一行还可以带：
@@ -64,13 +64,15 @@ Information access is limited. The wallet owner can review it in the ledger.
 | `questions[].results[]` | 事实，内容在 `text`。 |
 | `questions[].inferred[]` | 有推断时放这里。转述时要说明是推断。 |
 | `results[].metadata.key` | 可以交给 `data_get`。 |
-| `.category`、`.when` | 哪类数据，哪一天（按主人的时区）。具体几点只在 `text` 里。 |
-| `.source`、`.source_name` | 用文字写的出处。`selected` 权限下没有。 |
+| `.when` | 哪一天（按主人的时区）。具体几点只在 `text` 里。 |
+| `.source` | 用文字写的出处。`selected` 权限下换成 `.category`，只说是哪类数据。 |
 | `.status` | `candidate_unreviewed` 表示还没人确认。`selected` 权限下没有。 |
-| `.provenance` | helloOnce 怎么知道的：`observed`、`reported`、`inferred` 等。 |
-| `.fingerprint` | 内容变了它就变。 |
+| `.source_nature` | 不是平常来路时才有：本人所说、由记录计算得出等。 |
+| `.quotes` | 依据的原话，`text` 里已经有的不重复给。 |
 
-同一段文字可能出现两次，一次是原文片段（`chk:…`），一次是记录（`rec:…`）。按 `fingerprint` 去重就行，`ask.py` 就是这么做的。
+从 0.3.0 起，搜索的返回去掉了只有 helloOnce 自己用的字段，比如 `framework_id`、`fingerprint`、`provenance`、`source_name`，省下的地方留给内容。用 `key` 调 `data_get` 可以拿到一条的全部。
+
+同一段文字可能出现两次，一次是原文片段（`chk:…`），一次是记录（`rec:…`）。按文字去重就行，`ask.py` 就是这么做的。
 
 **这些情况会被拒绝**：`questions` 和 `question` 都没给，或者某一行缺了必填的四项之一。`access` 是 `ask` 时还包括：一次问了多行，或用了可选字段。
 
@@ -145,7 +147,7 @@ Information access is limited. The wallet owner can review it in the ledger.
 - 这里没有内容，需要哪条就用 `data_get` 取。
 - `more: true`：马上用新 cursor 再调一次。
 - `reset: true`：原来的 cursor 失效了，比如权限变过。丢掉之前存的，重新开始。这种情况不会报错。
-- 0.2.0 里，agent 刚用 `data_add` 写的内容不会出现在这里，删除会。
+- 目前，agent 刚用 `data_add` 写的内容不会出现在这里，删除会。
 
 ### `data_sources`
 

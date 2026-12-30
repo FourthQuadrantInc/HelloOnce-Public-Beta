@@ -76,17 +76,16 @@ def main():
         sys.exit("Nothing found. That does not mean it is untrue, only that no record says so.")
 
     facts = {}                                               # a passage and its record can carry the same text
-    for item in row.get("results", []) + row.get("inferred", []):
-        mark = item["metadata"].get("fingerprint", item["framework_id"])
-        if mark not in facts or "source_name" in item["metadata"]:
-            facts[mark] = item
-    for item in facts.values():
+    for kind in ("results", "inferred"):
+        for item in row.get(kind, []):
+            facts.setdefault(" ".join(item["text"].split()), (kind, item))
+    for kind, item in facts.values():
         meta = item["metadata"]
         source = meta.get("source") or f"{meta.get('category', 'record')}, {meta.get('when', 'undated')}"
-        notes = [word for word, true in (("inferred", meta.get("provenance") == "inferred"),
+        notes = [word for word, true in (("inferred", kind == "inferred"),
                                          ("not reviewed", meta.get("status") == "candidate_unreviewed")) if true]
         print(f"- {item['text']}\n  source: {source}" + (f" ({', '.join(notes)})" if notes else ""))
-        print(f"  key: {meta.get('key', item['framework_id'])}")
+        print(f"  key: {meta.get('key') or item.get('framework_id')}")
 
 
 if __name__ == "__main__":

@@ -22,9 +22,9 @@
 
 helloOnce is your data wallet. It keeps the originals of your chats, recordings, photos, mail and calendar on your own computer and reads them into records that each point back to their source. Any agent you approve opens your wallet over MCP: it says what it needs and why, gets facts with their sources, and every handoff is written down.
 
-[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-020) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
+[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-030) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
 
-**Latest: helloOnce 0.2.0**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
+**Latest: helloOnce 0.3.0**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 <div align="center">
 
-<img alt="Version 0.2.0, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Version 0.2.0, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Version 0.3.0, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Version 0.3.0, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 <div align="center">
 
-<img alt="Native packages: macOS Apple silicon 0.2.0, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Native packages: macOS Apple silicon 0.2.0, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.0, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.0, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 | Platform | Requires | Latest package |
 |---|---|---|
-| macOS (Apple silicon) | macOS 26 or later | [0.2.0](https://helloonce.ai/download) |
+| macOS (Apple silicon) | macOS 26 or later | [0.3.0](https://helloonce.ai/download) |
 | Windows (x64) | Windows 10/11 | [0.1.23][release] |
 | Linux (x86_64) | glibc 2.35 or later (Ubuntu 22.04+) | [0.1.9][release-019] |
 
@@ -182,15 +182,16 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · What's new in 0.2.0
+## 03 · What's new in 0.3.0
 
-- **A Mac app.** Home, your day, chat, to-dos, everything you've saved, the ledger, sources and settings are in one window. No browser tab.
-- **Home starts with what matters now**, then your day: who you met, what was said, what you did, each one open to look into.
-- **Every handoff in plain words.** What an agent was given is one sentence you can read; open it to see what and why.
-- **New versions install from inside the app.**
-- **Faster.** Signed in, chats you connect are organized about four times faster.
+- **Something to see in a minute.** About a minute after you connect your first source, Home starts to fill, and My Day shows at once since when it has been recording.
+- **Agents find more.** Questions about a stretch of time are looked up both by the dates in the question and by the range the agent gave, and more records and originals can come back at once, the most relevant first.
+- **Quicker searches.** With a lot of data, looking through it on your Mac went from several seconds, up to ten, to about two.
+- **It knows your voice.** helloOnce learns which words in a recording are yours. The voiceprint is made, encrypted and kept on your Mac, and you can turn it off.
+- **Home, Sources and Settings, tidied up.** One set of type sizes, glass icons you can change with a click, and the last things handed to your agents listed on Home.
+- **A change in what cloud models are sent.** Text sent to be organized and searched now carries other people's names as they are, so everything about one person lines up. Passwords and card numbers are still masked.
 
-Full notes: [0.2.0](docs/releases/0.2.0.md). Earlier: [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
+Full notes: [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
 
 <div align="center">
 
@@ -248,7 +249,7 @@ Open **Connections → Sources → Add a phone**. It shows both apps, each with 
 - **Android:** [helloOnce for Android 2.1][android] (Android 10 or later, no root).
 - **iPhone:** a beta through TestFlight ([join][ios]; install Apple's TestFlight app first).
 
-Pair by scanning the code in the app, then turn on what you want sent: contacts, calendar, messages, calls, photos and videos, recordings, a folder, notifications, places, app usage and health data. Each kind arrives as its own records, and your phone's page shows what has arrived. Recordings are transcribed with your speech model (a helloOnce account sets one up).
+Pair by scanning the code in the app, then turn on what you want sent: contacts, calendar, messages, calls, photos and videos, recordings, a folder, notifications, places, app usage and health data. Each kind arrives as its own records, and your phone's page shows what has arrived. Recordings are transcribed with your speech model (a helloOnce account sets one up). On a Mac, helloOnce also learns which of the words are yours.
 
 <div align="center">
 
@@ -297,7 +298,7 @@ See the [phone recording guide][mobile] for the protocol and security boundaries
 
 **Connections → Sources** lists everything helloOnce can read. Every source is off until you turn it on, starts with the last three months, and offers the past year or everything from its ··· menu. Each opens the same detail window: what it reads, what it never reads, and its own records.
 
-- **This computer.** On a Mac: Photos, Voice Memos, Messages and WhatsApp, Calendar, Reminders, Notes, calls, browsing history (Safari, Chrome, Edge) and computer history, each with its own switch. On Windows: computer history and Chrome / Edge browsing history. helloOnce's helper app asks macOS for each permission; the 0.2.0 app is signed and notarized by Apple. Chats are read one to one and in small groups; service messages are kept only when addressed to you.
+- **This computer.** On a Mac: Photos, Voice Memos, Messages and WhatsApp, Calendar, Reminders, Notes, calls, browsing history (Safari, Chrome, Edge) and computer history, each with its own switch. On Windows: computer history and Chrome / Edge browsing history. helloOnce's helper app asks macOS for each permission; the app is signed and notarized by Apple. Chats are read one to one and in small groups; service messages are kept only when addressed to you.
 - **Platforms.** Notion, GitHub, Linear, Todoist, TickTick, Raindrop and others sign in on the platform's own page and read straight into your computer, grouped by what they are for. Notion syncs every 15 minutes while helloOnce runs; disconnecting stops reading and revokes access, and saved records are kept.
 - **Your phone and other devices** pair by QR code (see [Your phone](#05--your-phone)).
 - **Files.** Upload files in the WebUI; the originals are kept and every record links back to them.
@@ -330,7 +331,8 @@ See the [connection guide][connectors].
 - **Content for model processing** goes only to the endpoints you configure, or, when you sign in to a helloOnce account, to that account's model service. Read the provider's privacy policy before you enable one.
 - **Phone data** is encrypted on the phone. The relay never receives the key and handles only ciphertext.
 - **The helloOnce website** cannot read your records or your local access token.
-- **Installers and releases** contain no model weights, personal data, credentials or records.
+- **Your voiceprint** is made, encrypted and kept on your Mac. It is never uploaded, and turning it off in Settings › Privacy deletes it.
+- **Installers and releases** contain no personal data, credentials or records. The Mac app carries one small model, the one that tells your voice apart on your own Mac.
 
 <div align="center">
 

@@ -31,7 +31,7 @@ umask 077
   --description "Events from an .ics file" > my-calendar.json
 ```
 
-macOS asks you to confirm. In 0.2.0 that dialog is in Chinese: **允许** is Allow, **拒绝** is Deny. The file then holds:
+macOS asks you to confirm. For now that dialog is in Chinese: **允许** is Allow, **拒绝** is Deny. The file then holds:
 
 ```json
 {
@@ -187,7 +187,7 @@ Living room: 21.5 °C (just now)
 
 ## Plugins
 
-A plugin is a folder with a manifest and a program. helloOnce starts the program, gives it a token and restarts it if it stops. In 0.2.0 plugins send readings, not events.
+A plugin is a folder with a manifest and a program. helloOnce starts the program, gives it a token and restarts it if it stops. For now plugins send readings, not events.
 
 Four come with helloOnce: `home-assistant`, `mqtt`, `bambu-lab` and `webhook`. See what they need:
 

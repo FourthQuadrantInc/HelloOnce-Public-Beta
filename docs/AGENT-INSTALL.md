@@ -37,7 +37,7 @@ Anything else: install with `--clients none`, then follow §6 "Other agents".
 
 ## 2 · Check the computer
 
-- **A Mac on macOS 26 or later (Apple silicon): use the app, not this guide.** helloOnce 0.2.0 is a Mac app the person installs themself. Open https://helloonce.ai/download in their browser, tell them to open the downloaded file and drag helloOnce to Applications, and stop here: the app connects their agents, you included. An earlier version is backed up and upgraded by the app after it asks.
+- **A Mac on macOS 26 or later (Apple silicon): use the app, not this guide.** helloOnce is a Mac app the person installs themself. Open https://helloonce.ai/download in their browser, tell them to open the downloaded file and drag helloOnce to Applications, and stop here: the app connects their agents, you included. An earlier version is backed up and upgraded by the app after it asks.
 - **Platform.** macOS 14 or 15 on Apple Silicon, Linux x86_64 (glibc 2.35+), or Windows 10/11 x64. Anything else: stop and say helloOnce has no native package for it yet.
 - **Python 3.9+** for the installer only (`python3 --version`; Windows: `py -3 --version`). The app itself bundles its runtime.
 - **Existing install.** Run `helloonce doctor` (older installs: `openworld-memory doctor`). If it answers, note its `version` and `data_dir`; this is an upgrade.
@@ -49,7 +49,7 @@ Anything else: install with `--clients none`, then follow §6 "Other agents".
 
 Work in a new empty temporary directory.
 
-1. Get the release metadata: `https://api.github.com/repos/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tags/v0.1.23` (0.2.0 is the Mac app only). Note `tag_name` (`v0.1.23`) and check the asset list for the native package for this computer. If that release has no matching package, stop before modifying an existing installation. For Linux x86_64, the most recent public package is in [v0.1.9](https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.9).
+1. Get the release metadata: `https://api.github.com/repos/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tags/v0.1.23` (0.2.0 and later are the Mac app only). Note `tag_name` (`v0.1.23`) and check the asset list for the native package for this computer. If that release has no matching package, stop before modifying an existing installation. For Linux x86_64, the most recent public package is in [v0.1.9](https://github.com/FourthQuadrantInc/HelloOnce-Public-Beta/releases/tag/v0.1.9).
 2. Download its `install.py` and `SHA256SUMS` assets.
 3. Hash `install.py` (`shasum -a 256` · `sha256sum` · `Get-FileHash -Algorithm SHA256`) and compare with its line in `SHA256SUMS`. **Mismatch: stop**, delete the downloads, tell the person.
 4. Do not run anything else from that directory. The installer verifies the native package against `SHA256SUMS` itself.

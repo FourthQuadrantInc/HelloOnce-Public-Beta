@@ -10,14 +10,14 @@ helloOnce keeps a person's data on their own Mac and answers questions about it 
 
 ## Before you start
 
-Install helloOnce 0.2.0 for Mac and open it once. The app puts its command line program at `~/.local/bin/helloonce` and runs a service on this computer at `http://127.0.0.1:8765`. Check both:
+Install helloOnce 0.3.0 for Mac and open it once. The app puts its command line program at `~/.local/bin/helloonce` and runs a service on this computer at `http://127.0.0.1:8765`. Check both:
 
 ```bash
 ~/.local/bin/helloonce --version
 curl http://127.0.0.1:8765/healthz
 ```
 
-The first prints `0.2.0`. The second answers with `"status":"ok"`.
+The first prints `0.3.0`. The second answers with `"status":"ok"`.
 
 Get the examples:
 
@@ -39,7 +39,7 @@ umask 077
 ~/.local/bin/helloonce connection-config --name "my-agent" > connection.json
 ```
 
-macOS asks you to confirm. In 0.2.0 that dialog is in Chinese: **允许** is Allow, **拒绝** is Deny.
+macOS asks you to confirm. For now that dialog is in Chinese: **允许** is Allow, **拒绝** is Deny.
 
 `connection.json` now holds the token (`fma_…`). Treat it like a password: do not commit it, print it or paste it into a chat. The command prints it only once: run it again and it is refused, which leaves `connection.json` empty.
 

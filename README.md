@@ -327,7 +327,7 @@ See the [connection guide][connectors].
 <br>
 
 - **Your originals, records and evidence** stay on your computer, encrypted at rest.
-- **Content for model processing** goes only to the endpoints you configure, or, when you sign in to a helloOnce account, to that account's model service. **What is sent is everything you connect**, including health, money, photos and what others told you. Passwords and card numbers found in text are masked first; pictures are sent as they are. Read the provider's privacy policy before you enable one.
+- **Content for model processing** goes only to the endpoints you configure, or, when you sign in to a helloOnce account, to that account's model service. **What is sent is everything you connect**, including health, money, photos and what others told you. Passwords and card numbers found in text are masked first; pictures and recordings are sent as they are. Read the provider's privacy policy before you enable one.
 - **Phone data** is encrypted on the phone. The relay never receives the key and handles only ciphertext.
 - **The helloOnce website** cannot read your records or your local access token.
 - **Installers and releases** contain no model weights, personal data, credentials or records.

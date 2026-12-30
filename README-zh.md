@@ -22,9 +22,9 @@
 
 helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的原件留在你自己的电脑上，读成一条条指回出处的记录。你同意的每个 Agent 都通过 MCP 打开这个钱包：要什么、为什么要，先说清楚；拿到的是事实和出处，每一次交出都记下来。
 
-[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--030-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
+[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--031-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
 
-**最新版：helloOnce 0.3.0**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
+**最新版：helloOnce 0.3.1**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 <div align="center">
 
-<img alt="版本 0.3.0，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="版本 0.3.0，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="版本 0.3.1，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="版本 0.3.1，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 <div align="center">
 
-<img alt="各平台安装包：macOS Apple 芯片 0.3.0、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="各平台安装包：macOS Apple 芯片 0.3.0、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.1、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.1、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 | 平台 | 系统要求 | 最新安装包 |
 |---|---|---|
-| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.0](https://helloonce.ai/download) |
+| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.1](https://helloonce.ai/download) |
 | Windows（x64） | Windows 10/11 | [0.1.23][release] |
 | Linux（x86_64） | glibc 2.35 或更高（如 Ubuntu 22.04+） | [0.1.9][release-019] |
 
@@ -182,15 +182,14 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · 0.3.0 新内容
+## 03 · 0.3.1 新内容
 
-- **一分钟就有东西看。** 接上第一个来源后一分钟左右，首页就开始有卡片；打开电脑记录，「你的一天」马上写出从几点起在记录。
-- **Agent 找得更全。** 问某段时间的事，会按问题里的日期和 Agent 给的范围各找一遍；一次能给出的记录和原文更多，先给最切题的。
-- **搜得更快。** 资料多的时候，在本机翻找从几秒到十秒降到两秒左右。
-- **认得出你的声音。** 录音里哪些话是你说的，helloOnce 会自己学。声纹在你的 Mac 上生成、加密、保存，可以关掉。
-- **首页、来源和设置重新收拾过。** 字号统一，图标换成玻璃质感、点一下就能换，首页直接列出最近交给 Agent 的几次内容。
+- **刚放进来的，马上能问。** 粘贴一张截图、拖进一个文件，Agent 立刻找得到，什么语言都行；写的备注也跟着走。
+- **「我的一天」一件件列。** 先是正在做的，再是当天做完和经历的；刚装好的第一天，每十分钟多一行。
+- **首页和记录更省心。** 首页没整理好，几分钟后就自己再试；收进来的每一条都写成一句话，点一下就是详情。
+- **换了 Mac，输一次恢复码就能接着用。** 恢复码可以存到“密码”，也可以存到账号。
 
-完整说明：[0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
+完整说明：[0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
 
 <div align="center">
 
@@ -300,7 +299,7 @@ MCP 服务会向每个 Agent 说明以下规则：
 - **这台电脑。** Mac 上：照片、语音备忘录、信息和 WhatsApp、日历、提醒事项、备忘录、通话、浏览记录（Safari、Chrome、Edge）和电脑记录，各有开关。Windows 上：电脑记录和 Chrome / Edge 浏览记录。helloOnce 的小助手 App 向 macOS 申请各项权限；App 已由 Apple 签名和公证。聊天只读私聊和小群；服务号消息只保留专门发给你的。
 - **平台。** Notion、GitHub、Linear、Todoist、滴答清单、Raindrop 等在平台自己的页面登录，直接读到你的电脑上，按用途分组。helloOnce 运行时 Notion 每 15 分钟同步一次；断开会停止读取并撤销授权，已保存的记录保留。
 - **手机和其他设备**扫码配对（见[你的手机](#05--你的手机)）。
-- **文件。** 在 WebUI 里上传，原件保留，每条记录都指回原件。
+- **文件。** Mac 上点铃铛旁边的加号、在任何一页按 ⌘V，或直接拖进窗口，还能附一句备注；Windows 和 Linux 上在 WebUI 里上传。原件保留，每条记录都指回原件。
 
 详见[连接说明][connectors]。
 

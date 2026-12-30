@@ -2,7 +2,7 @@
 
 [简体中文](tools.zh-CN.md) · [Get started](README.md) · [Bring your own data](sources.md)
 
-helloOnce 0.3.0 offers 15 tools on one MCP server, `my-data-wallet`. Call `tools/list` for the exact schemas. This page says what each tool is for and what to look at in the reply.
+helloOnce 0.3.1 offers 15 tools on one MCP server, `my-data-wallet`. Call `tools/list` for the exact schemas. This page says what each tool is for and what to look at in the reply.
 
 ## What applies to every tool
 

@@ -22,9 +22,9 @@
 
 helloOnce is your data wallet. It keeps the originals of your chats, recordings, photos, mail and calendar on your own computer and reads them into records that each point back to their source. Any agent you approve opens your wallet over MCP: it says what it needs and why, gets facts with their sources, and every handoff is written down.
 
-[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-031) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
+[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-032) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
 
-**Latest: helloOnce 0.3.1**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
+**Latest: helloOnce 0.3.2**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 <div align="center">
 
-<img alt="Version 0.3.1, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Version 0.3.1, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Version 0.3.2, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Version 0.3.2, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 <div align="center">
 
-<img alt="Native packages: macOS Apple silicon 0.3.1, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Native packages: macOS Apple silicon 0.3.1, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.2, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.2, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 | Platform | Requires | Latest package |
 |---|---|---|
-| macOS (Apple silicon) | macOS 26 or later | [0.3.1](https://helloonce.ai/download) |
+| macOS (Apple silicon) | macOS 26 or later | [0.3.2](https://helloonce.ai/download) |
 | Windows (x64) | Windows 10/11 | [0.1.23][release] |
 | Linux (x86_64) | glibc 2.35 or later (Ubuntu 22.04+) | [0.1.9][release-019] |
 
@@ -182,14 +182,13 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · What's new in 0.3.1
+## 03 · What's new in 0.3.2
 
-- **Ask about what you just added.** Paste a screenshot or drop in a file, and your agents find it right away, whatever language it is in. The note you write goes with it.
-- **My Day, one thing at a time.** What you're at now, then what you did and lived today. On your first day it gets another line with every ten minutes.
-- **Home and Records look after themselves.** When Home can't be prepared it tries again within minutes. Everything that came in is one plain line, and a click shows its details.
-- **On a new Mac, one recovery code and you carry on.** Keep it in Passwords, or in your account.
+- **Disconnect a source, and take what it saved with it.** Tick one box when you disconnect an online service. Leave it unticked and everything stays, as before.
+- **Leaving Google is one step.** Disconnect the last source of a Google account and its access is taken back at Google too.
+- **Mail, events and documents, easy to read.** Open one and its title comes first, then who, when and where, in the language of the app.
 
-Full notes: [0.3.1](docs/releases/0.3.1.md) · [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
+Full notes: [0.3.2](docs/releases/0.3.2.md) · [0.3.1](docs/releases/0.3.1.md) · [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
 
 <div align="center">
 

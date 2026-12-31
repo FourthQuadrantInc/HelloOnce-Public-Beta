@@ -22,9 +22,9 @@
 
 helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的原件留在你自己的电脑上，读成一条条指回出处的记录。你同意的每个 Agent 都通过 MCP 打开这个钱包：要什么、为什么要，先说清楚；拿到的是事实和出处，每一次交出都记下来。
 
-[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--031-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
+[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--032-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
 
-**最新版：helloOnce 0.3.1**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
+**最新版：helloOnce 0.3.2**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 <div align="center">
 
-<img alt="版本 0.3.1，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="版本 0.3.1，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="版本 0.3.2，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="版本 0.3.2，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 <div align="center">
 
-<img alt="各平台安装包：macOS Apple 芯片 0.3.1、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="各平台安装包：macOS Apple 芯片 0.3.1、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.2、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.2、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 | 平台 | 系统要求 | 最新安装包 |
 |---|---|---|
-| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.1](https://helloonce.ai/download) |
+| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.2](https://helloonce.ai/download) |
 | Windows（x64） | Windows 10/11 | [0.1.23][release] |
 | Linux（x86_64） | glibc 2.35 或更高（如 Ubuntu 22.04+） | [0.1.9][release-019] |
 
@@ -182,14 +182,13 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · 0.3.1 新内容
+## 03 · 0.3.2 新内容
 
-- **刚放进来的，马上能问。** 粘贴一张截图、拖进一个文件，Agent 立刻找得到，什么语言都行；写的备注也跟着走。
-- **「我的一天」一件件列。** 先是正在做的，再是当天做完和经历的；刚装好的第一天，每十分钟多一行。
-- **首页和记录更省心。** 首页没整理好，几分钟后就自己再试；收进来的每一条都写成一句话，点一下就是详情。
-- **换了 Mac，输一次恢复码就能接着用。** 恢复码可以存到“密码”，也可以存到账号。
+- **断开来源时，可以把它存下的一起删掉。** 断开网上平台时勾一下就行；不勾就和以前一样，内容都留着。
+- **离开谷歌只要一步。** 断开一个谷歌账号的最后一个来源，谷歌那边的授权也一起收回。
+- **邮件、日程和文档，点开就看得懂。** 先是标题，再是谁、什么时候、在哪里，都跟着界面的语言走。
 
-完整说明：[0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
+完整说明：[0.3.2](docs/releases/0.3.2.zh-CN.md) · [0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
 
 <div align="center">
 

@@ -22,9 +22,9 @@
 
 helloOnce is your data wallet. It keeps the originals of your chats, recordings, photos, mail and calendar on your own computer and reads them into records that each point back to their source. Any agent you approve opens your wallet over MCP: it says what it needs and why, gets facts with their sources, and every handoff is written down.
 
-[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-032) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
+[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-033) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
 
-**Latest: helloOnce 0.3.2**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
+**Latest: helloOnce 0.3.3**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 <div align="center">
 
-<img alt="Version 0.3.2, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Version 0.3.2, storage on your computer, a Mac app, and MCP with 15 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Version 0.3.3, storage on your computer, a Mac app, and MCP with 17 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Version 0.3.3, storage on your computer, a Mac app, and MCP with 17 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 <div align="center">
 
-<img alt="Native packages: macOS Apple silicon 0.3.2, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Native packages: macOS Apple silicon 0.3.2, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.3, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.3, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 | Platform | Requires | Latest package |
 |---|---|---|
-| macOS (Apple silicon) | macOS 26 or later | [0.3.2](https://helloonce.ai/download) |
+| macOS (Apple silicon) | macOS 26 or later | [0.3.3](https://helloonce.ai/download) |
 | Windows (x64) | Windows 10/11 | [0.1.23][release] |
 | Linux (x86_64) | glibc 2.35 or later (Ubuntu 22.04+) | [0.1.9][release-019] |
 
@@ -182,13 +182,13 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · What's new in 0.3.2
+## 03 · What's new in 0.3.3
 
-- **Disconnect a source, and take what it saved with it.** Tick one box when you disconnect an online service. Leave it unticked and everything stays, as before.
-- **Leaving Google is one step.** Disconnect the last source of a Google account and its access is taken back at Google too.
-- **Mail, events and documents, easy to read.** Open one and its title comes first, then who, when and where, in the language of the app.
+- **Your sleep and your steps, on Home.** Health & Activity sits under My Day and compares you with your own week before.
+- **Connect Home Assistant.** Put in its address and a token, and helloOnce keeps up with your home: who is in, doors and windows, the air indoors, what is playing.
+- **“Show me that photo.”** Ask an agent and helloOnce opens it on your Mac, or plays just the part of a recording you mean.
 
-Full notes: [0.3.2](docs/releases/0.3.2.md) · [0.3.1](docs/releases/0.3.1.md) · [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
+Full notes: [0.3.3](docs/releases/0.3.3.md) · [0.3.2](docs/releases/0.3.2.md) · [0.3.1](docs/releases/0.3.1.md) · [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
 
 <div align="center">
 
@@ -210,7 +210,9 @@ helloOnce serves one MCP server, `my-data-wallet`, over stdio, and an authentica
 |---|---|
 | `data_catalog` | The outline of what helloOnce holds, by need, with what is current, out of date or in conflict |
 | `data_search` | Answers a short table of questions (need, reason, use) with values and their evidence |
-| `data_get` | One record, page, series or original by its key |
+| `data_get` | One record, page or series by its key |
+| `data_open` | Shows you a photo or plays a recording on your Mac, when you ask for it. The agent gets no file |
+| `data_original` | The original file of something it has already read, for an agent with full access whose task needs the file |
 | `data_handoff` | Picks up a conversation you had in another agent |
 | `data_changes` | The keys that changed since a cursor, for an agent that keeps working between conversations |
 | `data_add` | Reports a durable fact, preference or change you shared |

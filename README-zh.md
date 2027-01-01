@@ -22,9 +22,9 @@
 
 helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的原件留在你自己的电脑上，读成一条条指回出处的记录。你同意的每个 Agent 都通过 MCP 打开这个钱包：要什么、为什么要，先说清楚；拿到的是事实和出处，每一次交出都记下来。
 
-[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--032-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
+[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--033-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
 
-**最新版：helloOnce 0.3.2**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
+**最新版：helloOnce 0.3.3**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 <div align="center">
 
-<img alt="版本 0.3.2，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="版本 0.3.2，存储在你的电脑上，Mac App 界面，MCP 提供 15 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="版本 0.3.3，存储在你的电脑上，Mac App 界面，MCP 提供 17 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="版本 0.3.3，存储在你的电脑上，Mac App 界面，MCP 提供 17 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 <div align="center">
 
-<img alt="各平台安装包：macOS Apple 芯片 0.3.2、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="各平台安装包：macOS Apple 芯片 0.3.2、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.3、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.3、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 | 平台 | 系统要求 | 最新安装包 |
 |---|---|---|
-| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.2](https://helloonce.ai/download) |
+| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.3](https://helloonce.ai/download) |
 | Windows（x64） | Windows 10/11 | [0.1.23][release] |
 | Linux（x86_64） | glibc 2.35 或更高（如 Ubuntu 22.04+） | [0.1.9][release-019] |
 
@@ -182,13 +182,13 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · 0.3.2 新内容
+## 03 · 0.3.3 新内容
 
-- **断开来源时，可以把它存下的一起删掉。** 断开网上平台时勾一下就行；不勾就和以前一样，内容都留着。
-- **离开谷歌只要一步。** 断开一个谷歌账号的最后一个来源，谷歌那边的授权也一起收回。
-- **邮件、日程和文档，点开就看得懂。** 先是标题，再是谁、什么时候、在哪里，都跟着界面的语言走。
+- **首页能看到睡眠和步数。** 「健康与运动」在「我的一天」下面，跟你自己前一周比。
+- **可以连 Home Assistant 了。** 填上地址和令牌，家里有没有人、门窗、室内环境、正在放什么，都会记下来。
+- **「给我看那张照片」。** 跟 Agent 说一声，helloOnce 就在你的 Mac 上打开；录音也能只放你要的那一段。
 
-完整说明：[0.3.2](docs/releases/0.3.2.zh-CN.md) · [0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
+完整说明：[0.3.3](docs/releases/0.3.3.zh-CN.md) · [0.3.2](docs/releases/0.3.2.zh-CN.md) · [0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
 
 <div align="center">
 
@@ -210,7 +210,9 @@ helloOnce 通过 stdio 提供一个 MCP 服务 `my-data-wallet`，并在 `/mcp/`
 |---|---|
 | `data_catalog` | 按需求列出 helloOnce 有哪些信息，哪些是当前的、过时的或有冲突的 |
 | `data_search` | 接收一张提问表（要什么、为什么、拿到后改变什么），给出值和证据 |
-| `data_get` | 按 key 取一条记录、一页摘要、一组数据或一件原件 |
+| `data_get` | 按 key 取一条记录、一页摘要或一组数据 |
+| `data_open` | 你要看照片、听录音时，在你的 Mac 上打开；Agent 拿不到文件 |
+| `data_original` | 任务需要文件本身时，有完整权限的 Agent 可以取它读到过的那一条的原件 |
 | `data_handoff` | 接着你在别的 Agent 里的对话聊 |
 | `data_changes` | 从某个游标起变过的 key，给在对话之外持续工作的 Agent 用 |
 | `data_add` | 上报你提到的长期事实、偏好或变化 |

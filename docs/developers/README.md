@@ -10,14 +10,14 @@ helloOnce keeps a person's data on their own Mac and answers questions about it 
 
 ## Before you start
 
-Install helloOnce 0.3.2 for Mac and open it once. The app puts its command line program at `~/.local/bin/helloonce` and runs a service on this computer at `http://127.0.0.1:8765`. Check both:
+Install helloOnce 0.3.3 for Mac and open it once. The app puts its command line program at `~/.local/bin/helloonce` and runs a service on this computer at `http://127.0.0.1:8765`. Check both:
 
 ```bash
 ~/.local/bin/helloonce --version
 curl http://127.0.0.1:8765/healthz
 ```
 
-The first prints `0.3.2`. The second answers with `"status":"ok"`.
+The first prints `0.3.3`. The second answers with `"status":"ok"`.
 
 Get the examples:
 
@@ -76,7 +76,7 @@ An agent you register yourself reads nothing until you say so. In the app:
 2. Under **Info**, turn on **Read Your Data**.
 3. Leave **How Deep It Can Read** at **Originals**. On a lower setting, the events you write below are not found.
 
-It can now read everything you have saved, and write back what you ask it to remember. It gets the exact words, but not the original files, and no passwords. Turn the switch off at any time to stop it.
+It can now read everything you have saved, and write back what you ask it to remember. It gets the exact words, and the original file when a task needs it, but no passwords. Turn the switch off at any time to stop it.
 
 ## 3. Write some data in
 

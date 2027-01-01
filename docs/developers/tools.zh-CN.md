@@ -2,7 +2,7 @@
 
 [English](tools.md) · [快速上手](README.zh-CN.md) · [接入你自己的数据](sources.zh-CN.md)
 
-helloOnce 0.3.2 有一个 MCP 服务 `my-data-wallet`，提供 15 个工具。准确的参数结构以 `tools/list` 为准，这里讲每个工具是干什么的、返回里该看什么。
+helloOnce 0.3.3 有一个 MCP 服务 `my-data-wallet`，提供 17 个工具。准确的参数结构以 `tools/list` 为准，这里讲每个工具是干什么的、返回里该看什么。
 
 ## 所有工具通用
 
@@ -14,8 +14,8 @@ helloOnce 0.3.2 有一个 MCP 服务 `my-data-wallet`，提供 15 个工具。�
 | --- | --- |
 | `ask` | 还什么都读不到，`data_search` 返回 `withheld`。自己登记的 agent 从这里开始。 |
 | 没有这一项 | 可以读取：本页所有工具。 |
-| `full` | `data_search`、`data_get`、`data_catalog`、`data_changes`。主人把**最深能看到哪**调到了**原文**以下，所以不给原话，也不能写回。 |
-| `selected` | `data_search`、`data_get`、`data_catalog`、`data_changes`，只限主人以前选过的几类。 |
+| `full` | `data_search`、`data_get`、`data_open`、`data_catalog`、`data_changes`。主人把**最深能看到哪**调到了**原文**以下，所以不给原话，也不能写回。 |
+| `selected` | `data_search`、`data_get`、`data_open`、`data_catalog`、`data_changes`，只限主人以前选过的几类。 |
 | `stopped` | 只有 `data_health`。主人关掉了读取。 |
 | `reconnect` | 只有 `data_health`。这个 stdio 连接没带有效令牌。 |
 
@@ -27,7 +27,7 @@ helloOnce 0.3.2 有一个 MCP 服务 `my-data-wallet`，提供 15 个工具。�
 Information access is limited. The wallet owner can review it in the ledger.
 ```
 
-**有些东西永远拿不到**，允许读取也一样：原始文件，密码和其他凭据。
+**有些东西永远拿不到**，允许读取也一样：密码和其他凭据。原始文件只能用 `data_original` 一件件取，而且得是已经读到过的那一条。
 
 **句子是给人看的。** `usage`、`why`、`source`、`note` 跟着主人的语言，可能是中文也可能是英文。程序里请判断 `status`、`key`、`category`，不要判断句子。
 
@@ -99,6 +99,28 @@ Information access is limited. The wallet owner can review it in the ledger.
 看 `result.text` 和 `result.metadata`，和搜索结果一样。`result: null` 表示没有这一条，或者你没有权限，返回里不会说是哪一种。
 
 状态要一组一组地取。只写 `status:now` 只会返回其中一组。
+
+### `data_open`
+
+在主人的 Mac 上用 helloOnce 打开一张照片，或播放一段录音。只在主人要看、要听的时候用。文件不会返回给你。
+
+| 参数 | |
+| --- | --- |
+| `key` | 已经给过你的 `rec:…` 或 `chk:…`。 |
+| `start_seconds`、`end_seconds` | 录音用：放哪一段。都不填时，`chk:…` 放它指的那一段，`rec:…` 放整段录音。 |
+
+`status` 是 `requested`，说明已经交给 App；`viewer_unavailable`，说明没有能打开它的 Mac App；`unavailable`，说明不能打开。
+
+### `data_original`
+
+交出你读过的那条记录背后的原始文件。只在任务需要文件本身时用。需要完整权限，而且没有任何限制。
+
+| 参数 | |
+| --- | --- |
+| `key` | 已经给过你的 `rec:…` 或 `chk:…`。 |
+| `offset_bytes`、`expected_sha256` | 大文件用：把上一次返回的 `next_offset_bytes` 和 `sha256` 传回来，直到不再有 `next_offset_bytes`，再用 `sha256` 核对整个文件。 |
+
+`status: "unavailable"` 就到此为止：文件里可能有密码、受保护，或者已经不在了。返回里不会说是哪一种。
 
 ### `data_catalog`
 

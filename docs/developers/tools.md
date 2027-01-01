@@ -2,7 +2,7 @@
 
 [简体中文](tools.zh-CN.md) · [Get started](README.md) · [Bring your own data](sources.md)
 
-helloOnce 0.3.2 offers 15 tools on one MCP server, `my-data-wallet`. Call `tools/list` for the exact schemas. This page says what each tool is for and what to look at in the reply.
+helloOnce 0.3.3 offers 17 tools on one MCP server, `my-data-wallet`. Call `tools/list` for the exact schemas. This page says what each tool is for and what to look at in the reply.
 
 ## What applies to every tool
 
@@ -14,8 +14,8 @@ helloOnce 0.3.2 offers 15 tools on one MCP server, `my-data-wallet`. Call `tools
 | --- | --- |
 | `ask` | Nothing can be read yet. `data_search` answers `withheld`. An agent you register yourself starts here. |
 | not there | Full access: every tool on this page. |
-| `full` | `data_search`, `data_get`, `data_catalog` and `data_changes`. The owner set **How Deep It Can Read** below **Originals**, so exact words are left out and writing back is refused. |
-| `selected` | `data_search`, `data_get`, `data_catalog` and `data_changes`, only for the kinds of data the owner chose earlier. |
+| `full` | `data_search`, `data_get`, `data_open`, `data_catalog` and `data_changes`. The owner set **How Deep It Can Read** below **Originals**, so exact words are left out and writing back is refused. |
+| `selected` | `data_search`, `data_get`, `data_open`, `data_catalog` and `data_changes`, only for the kinds of data the owner chose earlier. |
 | `stopped` | Only `data_health`. The owner turned reading off. |
 | `reconnect` | Only `data_health`. No valid token came with this stdio connection. |
 
@@ -27,7 +27,7 @@ The owner switches between `ask` or `stopped` and full access with **Read Your D
 Information access is limited. The wallet owner can review it in the ledger.
 ```
 
-**Some things never come out**, even with full access: original files, passwords and other credentials.
+**Some things never come out**, even with full access: passwords and other credentials. Original files come only through `data_original`, one at a time, for something the agent has already read.
 
 **Sentences are for people.** `usage`, `why`, `source` and `note` are in the owner's language, Chinese or English. Branch on `status`, `key` and `category`, never on a sentence.
 
@@ -99,6 +99,28 @@ Reads one item by its key.
 Look at `result.text` and `result.metadata`, the same as in a search result. `result: null` means there is no such item or you may not read it. The reply does not say which.
 
 Ask for one status group at a time. Plain `status:now` returns only one group.
+
+### `data_open`
+
+Shows the owner a photo, or plays a recording, in helloOnce on their Mac. Use it only when they ask to see or hear something. No file comes back to you.
+
+| Parameter | |
+| --- | --- |
+| `key` | A `rec:…` or `chk:…` key you have already been given. |
+| `start_seconds`, `end_seconds` | For recordings: the part to play. Leave both out to play the passage a `chk:…` key points to, or the whole recording for a `rec:…` key. |
+
+`status` is `requested` when it has been passed to the app, `viewer_unavailable` when there is no Mac app to show it, and `unavailable` when it can't be shown.
+
+### `data_original`
+
+Hands over the original file behind a record you have read. Use it only when the task needs the file itself. Needs full access with nothing held back.
+
+| Parameter | |
+| --- | --- |
+| `key` | A `rec:…` or `chk:…` key you have already been given. |
+| `offset_bytes`, `expected_sha256` | For large files: pass `next_offset_bytes` and `sha256` from the last reply until `next_offset_bytes` is gone. Then check the whole file against `sha256`. |
+
+`status: "unavailable"` means stop: the file may hold a password, be protected or be gone. The reply does not say which.
 
 ### `data_catalog`
 

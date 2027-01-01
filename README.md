@@ -22,9 +22,9 @@
 
 helloOnce is your data wallet. It keeps the originals of your chats, recordings, photos, mail and calendar on your own computer and reads them into records that each point back to their source. Any agent you approve opens your wallet over MCP: it says what it needs and why, gets facts with their sources, and every handoff is written down.
 
-[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-034) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
+[**Install**](#02--install) &nbsp;·&nbsp; [What's new](#03--whats-new-in-033) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [简体中文](README-zh.md)
 
-**Latest: helloOnce 0.3.4**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
+**Latest: helloOnce 0.3.3**, a Mac app of its own (Apple silicon, macOS 26 or later): **[download](https://helloonce.ai/download)**. Windows (x64) is on 0.1.23 and Linux (x86_64) on 0.1.9 for now.
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce is your data wallet. It keeps the originals of your chats, recordings,
 
 <div align="center">
 
-<img alt="Version 0.3.4, storage on your computer, a Mac app, and MCP with 17 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Version 0.3.4, storage on your computer, a Mac app, and MCP with 17 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Version 0.3.3, storage on your computer, a Mac app, and MCP with 17 tools." src="assets/glance-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Version 0.3.3, storage on your computer, a Mac app, and MCP with 17 tools." src="assets/glance-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 <div align="center">
 
-<img alt="Native packages: macOS Apple silicon 0.3.4, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
-<img alt="Native packages: macOS Apple silicon 0.3.4, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.3, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-light.svg#gh-light-mode-only" width="100%">
+<img alt="Native packages: macOS Apple silicon 0.3.3, Linux x86_64 0.1.9 and Windows x64 0.1.23, with their requirements." src="assets/platforms-en-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ To have your data organized, sign in to a helloOnce account or add your own mode
 
 | Platform | Requires | Latest package |
 |---|---|---|
-| macOS (Apple silicon) | macOS 26 or later | [0.3.4](https://helloonce.ai/download) |
+| macOS (Apple silicon) | macOS 26 or later | [0.3.3](https://helloonce.ai/download) |
 | Windows (x64) | Windows 10/11 | [0.1.23][release] |
 | Linux (x86_64) | glibc 2.35 or later (Ubuntu 22.04+) | [0.1.9][release-019] |
 
@@ -170,7 +170,7 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 ### First run
 
 - **WebUI.** Listens on `http://127.0.0.1:8765/` only. Setup prints a **private login link**; do not share it. Signing in once stays valid. The classic interface is at `/classic`.
-- **Media.** The Mac app brings what it needs for audio and video. On Windows and Linux they need FFmpeg/ffprobe installed.
+- **Media.** Audio and video need FFmpeg/ffprobe installed on the system.
 - **Language.** Switch the interface between English and Simplified Chinese under **Settings → Appearance → Language**. Summaries can be generated in the content languages you enable; originals, names and files keep their own language.
 
 <div align="center">
@@ -182,13 +182,13 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · What's new in 0.3.4
+## 03 · What's new in 0.3.3
 
-- **Ask about a moment in a video.** If the detail wasn't written down, helloOnce goes back to that part, looks again, and tells you the second it happens.
-- **The answer first, adverts after it.** A promotional email that comes in from now on is one record. Ask about offers and they come up as usual.
-- **Nothing else to install.** Videos, long recordings, older Office files, Pages, Numbers and Keynote, contacts and calendars are read as you put them in.
+- **Your sleep and your steps, on Home.** Health & Activity sits under My Day and compares you with your own week before.
+- **Connect Home Assistant.** Put in its address and a token, and helloOnce keeps up with your home: who is in, doors and windows, the air indoors, what is playing.
+- **“Show me that photo.”** Ask an agent and helloOnce opens it on your Mac, or plays just the part of a recording you mean.
 
-Full notes: [0.3.4](docs/releases/0.3.4.md) · [0.3.3](docs/releases/0.3.3.md) · [0.3.2](docs/releases/0.3.2.md) · [0.3.1](docs/releases/0.3.1.md) · [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
+Full notes: [0.3.3](docs/releases/0.3.3.md) · [0.3.2](docs/releases/0.3.2.md) · [0.3.1](docs/releases/0.3.1.md) · [0.3.0](docs/releases/0.3.0.md). Earlier: [0.2.0](docs/releases/0.2.0.md) · [0.1.23](docs/releases/0.1.23.md) · [0.1.22](docs/releases/0.1.22.md) · [0.1.21](docs/releases/0.1.21.md) · [0.1.20](docs/releases/0.1.20.md) · [0.1.19](docs/releases/0.1.19.md) · [0.1.13](docs/releases/0.1.13.md) · [0.1.9](docs/releases/0.1.9.md) (Linux) · [all releases][releases].
 
 <div align="center">
 

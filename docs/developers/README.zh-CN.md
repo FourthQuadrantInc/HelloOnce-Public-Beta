@@ -10,14 +10,14 @@ helloOnce 把一个人的数据存在他自己的 Mac 上，通过 MCP 回答关
 
 ## 开始之前
 
-装好 Mac 版 helloOnce 0.3.4，打开一次。App 会把命令行程序放到 `~/.local/bin/helloonce`，并在本机 `http://127.0.0.1:8765` 运行服务。先确认两样都在：
+装好 Mac 版 helloOnce 0.3.3，打开一次。App 会把命令行程序放到 `~/.local/bin/helloonce`，并在本机 `http://127.0.0.1:8765` 运行服务。先确认两样都在：
 
 ```bash
 ~/.local/bin/helloonce --version
 curl http://127.0.0.1:8765/healthz
 ```
 
-第一条输出 `0.3.4`，第二条的返回里有 `"status":"ok"`。
+第一条输出 `0.3.3`，第二条的返回里有 `"status":"ok"`。
 
 下载例子：
 

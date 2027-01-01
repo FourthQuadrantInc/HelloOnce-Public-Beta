@@ -41,7 +41,7 @@ Anything else: install with `--clients none`, then follow §6 "Other agents".
 - **Platform.** macOS 14 or 15 on Apple Silicon, Linux x86_64 (glibc 2.35+), or Windows 10/11 x64. Anything else: stop and say helloOnce has no native package for it yet.
 - **Python 3.9+** for the installer only (`python3 --version`; Windows: `py -3 --version`). The app itself bundles its runtime.
 - **Existing install.** Run `helloonce doctor` (older installs: `openworld-memory doctor`). If it answers, note its `version` and `data_dir`; this is an upgrade.
-- **FFmpeg** (`ffmpeg`, `ffprobe`) comes with the Mac app. On Windows and Linux it is optional; if missing there, mention once at the end that recordings and video need it.
+- **FFmpeg** (`ffmpeg`, `ffprobe`) is optional; if missing, mention once at the end that recordings and video need it.
 
 ---
 

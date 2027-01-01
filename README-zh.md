@@ -22,9 +22,9 @@
 
 helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的原件留在你自己的电脑上，读成一条条指回出处的记录。你同意的每个 Agent 都通过 MCP 打开这个钱包：要什么、为什么要，先说清楚；拿到的是事实和出处，每一次交出都记下来。
 
-[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--034-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
+[**安装**](#02--安装) &nbsp;·&nbsp; [新版本](#03--033-新内容) &nbsp;·&nbsp; [Releases][releases] &nbsp;·&nbsp; [English](README.md)
 
-**最新版：helloOnce 0.3.4**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
+**最新版：helloOnce 0.3.3**，一个独立的 Mac App（Apple 芯片，macOS 26 或更新）：**[下载](https://helloonce.ai/download)**。Windows（x64）目前是 0.1.23，Linux（x86_64）是 0.1.9。
 
 <br>
 
@@ -39,8 +39,8 @@ helloOnce 是你的数据钱包。聊天、录音、照片、邮件和日历的�
 
 <div align="center">
 
-<img alt="版本 0.3.4，存储在你的电脑上，Mac App 界面，MCP 提供 17 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="版本 0.3.4，存储在你的电脑上，Mac App 界面，MCP 提供 17 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="版本 0.3.3，存储在你的电脑上，Mac App 界面，MCP 提供 17 个工具。" src="assets/glance-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="版本 0.3.3，存储在你的电脑上，Mac App 界面，MCP 提供 17 个工具。" src="assets/glance-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -116,8 +116,8 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 <div align="center">
 
-<img alt="各平台安装包：macOS Apple 芯片 0.3.4、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
-<img alt="各平台安装包：macOS Apple 芯片 0.3.4、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.3、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-light.svg#gh-light-mode-only" width="100%">
+<img alt="各平台安装包：macOS Apple 芯片 0.3.3、Linux x86_64 0.1.9、Windows x64 0.1.23，及其系统要求。" src="assets/platforms-zh-dark.svg#gh-dark-mode-only" width="100%">
 
 </div>
 
@@ -125,7 +125,7 @@ https://raw.githubusercontent.com/FourthQuadrantInc/HelloOnce-Public-Beta/main/d
 
 | 平台 | 系统要求 | 最新安装包 |
 |---|---|---|
-| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.4](https://helloonce.ai/download) |
+| macOS（Apple 芯片） | macOS 26 或更新 | [0.3.3](https://helloonce.ai/download) |
 | Windows（x64） | Windows 10/11 | [0.1.23][release] |
 | Linux（x86_64） | glibc 2.35 或更高（如 Ubuntu 22.04+） | [0.1.9][release-019] |
 
@@ -170,7 +170,7 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 ### 首次使用
 
 - **WebUI。** 只监听 `http://127.0.0.1:8765/`。安装时会输出**私有的登录链接**，不要转发给别人。登录一次长期有效。经典界面在 `/classic`。
-- **媒体。** Mac App 自带处理音视频要用的程序。Windows 和 Linux 上需要系统装有 FFmpeg／ffprobe。
+- **媒体。** 音视频处理需要系统装有 FFmpeg／ffprobe。
 - **语言。** 在**设置 → 外观 → 语言**里切换英文或简体中文。摘要可以按你启用的内容语言生成；原件、名称和文件保留原来的语言。
 
 <div align="center">
@@ -182,13 +182,13 @@ openworld-memory-v0.1.9-linux-x86_64.tar.gz
 
 <br>
 
-## 03 · 0.3.4 新内容
+## 03 · 0.3.3 新内容
 
-- **问到视频里的某一刻，它会回去再看一眼。** 细节没记下来，就回到那段视频看，告诉你在第几秒。
-- **搜索先给你答案，广告往后排。** 新收到的推广邮件只记一条；问优惠的时候照常出来。
-- **不用再装别的软件。** 视频、长录音、老版 Office、Pages、Numbers、Keynote、通讯录、日历，放进来就能读。
+- **首页能看到睡眠和步数。** 「健康与运动」在「我的一天」下面，跟你自己前一周比。
+- **可以连 Home Assistant 了。** 填上地址和令牌，家里有没有人、门窗、室内环境、正在放什么，都会记下来。
+- **「给我看那张照片」。** 跟 Agent 说一声，helloOnce 就在你的 Mac 上打开；录音也能只放你要的那一段。
 
-完整说明：[0.3.4](docs/releases/0.3.4.zh-CN.md) · [0.3.3](docs/releases/0.3.3.zh-CN.md) · [0.3.2](docs/releases/0.3.2.zh-CN.md) · [0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
+完整说明：[0.3.3](docs/releases/0.3.3.zh-CN.md) · [0.3.2](docs/releases/0.3.2.zh-CN.md) · [0.3.1](docs/releases/0.3.1.zh-CN.md) · [0.3.0](docs/releases/0.3.0.zh-CN.md)。更早的版本：[0.2.0](docs/releases/0.2.0.zh-CN.md) · [0.1.23](docs/releases/0.1.23.zh-CN.md) · [0.1.22](docs/releases/0.1.22.zh-CN.md) · [0.1.21](docs/releases/0.1.21.zh-CN.md) · [0.1.20](docs/releases/0.1.20.zh-CN.md) · [0.1.19](docs/releases/0.1.19.zh-CN.md) · [0.1.13](docs/releases/0.1.13.zh-CN.md) · [0.1.9](docs/releases/0.1.9.zh-CN.md)（Linux）· [全部发布][releases]。
 
 <div align="center">
 

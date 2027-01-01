@@ -2,7 +2,7 @@
 
 [English](tools.md) · [快速上手](README.zh-CN.md) · [接入你自己的数据](sources.zh-CN.md)
 
-helloOnce 0.3.3 有一个 MCP 服务 `my-data-wallet`，提供 17 个工具。准确的参数结构以 `tools/list` 为准，这里讲每个工具是干什么的、返回里该看什么。
+helloOnce 0.3.4 有一个 MCP 服务 `my-data-wallet`，提供 17 个工具。准确的参数结构以 `tools/list` 为准，这里讲每个工具是干什么的、返回里该看什么。
 
 ## 所有工具通用
 

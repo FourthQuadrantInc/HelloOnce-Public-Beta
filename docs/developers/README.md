@@ -10,14 +10,14 @@ helloOnce keeps a person's data on their own Mac and answers questions about it 
 
 ## Before you start
 
-Install helloOnce 0.3.3 for Mac and open it once. The app puts its command line program at `~/.local/bin/helloonce` and runs a service on this computer at `http://127.0.0.1:8765`. Check both:
+Install helloOnce 0.3.4 for Mac and open it once. The app puts its command line program at `~/.local/bin/helloonce` and runs a service on this computer at `http://127.0.0.1:8765`. Check both:
 
 ```bash
 ~/.local/bin/helloonce --version
 curl http://127.0.0.1:8765/healthz
 ```
 
-The first prints `0.3.3`. The second answers with `"status":"ok"`.
+The first prints `0.3.4`. The second answers with `"status":"ok"`.
 
 Get the examples:
 
